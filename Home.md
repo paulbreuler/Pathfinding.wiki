@@ -1,6 +1,6 @@
 # Pathfinding
 
-![AI in Action](https://github.com/SudoSandwichX/Pathfinding/blob/master/AIPathing.PNG)
+![AI in Action](https://github.com/SudoSandwichX/Pathfinding/blob/master/Game%20Images/AI%20Moving.PNG)
 
 This is an open source project that is a personal exploration of A* for grid based pathfinding. I'm working on this as part of hackathons and free time as a way to continue exploring my passion outside of my day job.
 
