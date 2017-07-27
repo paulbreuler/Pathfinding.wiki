@@ -11,3 +11,12 @@ This is an open source project that is a personal exploration of A* for grid bas
 ## Stretch Goals:
 * Remove grid size limit and make algorithm build grid only around units based in a larger world container.
 * Have grid build using varying grid block sizes on low to high precision based on locality. e.g. if the target is far away we only need an approximate area of low density to locate. As we move closer increase precision.
+
+
+## Controls for Test Scene
+|Key   |Action   |
+|---|---|
+|Left Click   |Move target   |   
+|Right Click & Drag  |Rotate Camera   |  
+|WASD    |Pan Camera   |  
+|R    |Respawn AI to random spawn points   |   
