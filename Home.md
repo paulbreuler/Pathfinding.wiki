@@ -20,3 +20,4 @@ This is an open source project that is a personal exploration of A* for grid bas
 |Right Click & Drag  |Rotate Camera   |  
 |WASD    |Pan Camera   |  
 |R    |Respawn AI to random spawn points   |   
+|Space    |Scatter AI paths|  
